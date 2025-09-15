@@ -1,0 +1,41 @@
+movieId,title,genres,tmdbId,poster_url,avg_rating,rating_count
+1,The Dark Knight,Action|Crime|Drama,155,https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg,3.52,71
+2,Inception,Action|Sci-Fi|Thriller,27205,https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg,3.55,22
+3,The Matrix,Action|Sci-Fi,603,https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg,3.57,49
+4,Mad Max: Fury Road,Action|Adventure|Sci-Fi,76341,https://image.tmdb.org/t/p/w500/hA2ple9q4qnwxp3hKVNhroipsir.jpg,3.86,29
+5,John Wick,Action|Crime|Thriller,245891,https://image.tmdb.org/t/p/w500/fZPSd91yGE9fCcCe6OoQr6E3Bev.jpg,3.68,31
+6,The Hangover,Comedy,18785,https://image.tmdb.org/t/p/w500/is4lwV2NyqYqLqUfUc0bCCkyu9s.jpg,3.47,47
+7,Superbad,Comedy,8363,https://image.tmdb.org/t/p/w500/ek8e8XTUwxcxCy7Yt6QeLv4aSbb.jpg,3.54,24
+8,Anchorman,Comedy,8699,https://image.tmdb.org/t/p/w500/2gvbZMtV1Zsl7FedJa5ysbpBx2G.jpg,3.16,25
+9,Step Brothers,Comedy,12153,https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg,3.49,81
+10,Dumb and Dumber,Comedy,771,https://image.tmdb.org/t/p/w500/lpg8w2kG9sykSFk9By6CtgLi8Ls.jpg,3.61,49
+11,The Exorcist,Horror,9552,https://image.tmdb.org/t/p/w500/4ucLGcXVVSVnsfkGtbLY4XAius8.jpg,3.88,32
+12,Halloween,Horror|Thriller,948,https://image.tmdb.org/t/p/w500/aO9Nnv9Rmdk3ODtU9iKBP4LVYyZ.jpg,3.63,30
+13,A Nightmare on Elm Street,Horror,377,https://image.tmdb.org/t/p/w500/9W2V2l8a7V8t2C8o7c8e8f8g8h8i.jpg,3.66,41
+14,The Shining,Horror|Mystery|Thriller,694,https://image.tmdb.org/t/p/w500/9fgh3Ns1iRzlQNYuJyK0ARQZU7w.jpg,3.68,85
+15,Scream,Horror|Mystery|Thriller,4232,https://image.tmdb.org/t/p/w500/3O3klyyYpAZBBE4n7IngzTomRDp.jpg,3.64,85
+16,The Shawshank Redemption,Drama,278,https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg,3.44,82
+17,Forrest Gump,Drama|Romance,13,https://image.tmdb.org/t/p/w500/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg,3.52,33
+18,The Godfather,Crime|Drama,238,https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg,3.26,23
+19,Pulp Fiction,Crime|Drama,680,https://image.tmdb.org/t/p/w500/d5iIlFn5s0ImszYzBPb8JPIfbXD.jpg,3.64,100
+20,Goodfellas,Crime|Drama,769,https://image.tmdb.org/t/p/w500/aKuFiU82s5ISJpGZp7YkIr3kCUd.jpg,3.7,44
+21,Blade Runner,Sci-Fi|Thriller,78,https://image.tmdb.org/t/p/w500/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg,3.73,94
+22,Alien,Horror|Sci-Fi|Thriller,348,https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg,3.57,84
+23,Star Wars,Action|Adventure|Sci-Fi,11,https://image.tmdb.org/t/p/w500/6FfCtAuVAW8XJjZ7eWeLibRLWTw.jpg,3.67,61
+24,Interstellar,Adventure|Drama|Sci-Fi,157336,https://image.tmdb.org/t/p/w500/rAiYTfKGqDCRIIqo664sY9XZIvQ.jpg,3.62,86
+25,Avatar,Action|Adventure|Fantasy|Sci-Fi,19995,https://image.tmdb.org/t/p/w500/kyeqWdyUXW608qlYkRqosgbbJyK.jpg,3.77,48
+26,Titanic,Drama|Romance,597,https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg,3.69,85
+27,The Notebook,Drama|Romance,11036,https://image.tmdb.org/t/p/w500/rNzQyW4f8B8cQeg7Dgj3n6eTUXk.jpg,3.71,76
+28,Casablanca,Drama|Romance,289,https://image.tmdb.org/t/p/w500/5K7cOHoay2mZusSLezBOY0Qxh8a.jpg,3.26,69
+29,When Harry Met Sally,Comedy|Romance,639,https://image.tmdb.org/t/p/w500/2eA2nTlmQkLqoXTaR0lKMRqX8u2.jpg,3.43,63
+30,Pretty Woman,Comedy|Romance,489,https://image.tmdb.org/t/p/w500/f4px0q4gl7uWxblbWzPyOImc3hN.jpg,3.43,35
+31,Se7en,Crime|Mystery|Thriller,807,https://image.tmdb.org/t/p/w500/69Sns8WoET6CfaYlIkHbla4l7nC.jpg,3.72,46
+32,The Silence of the Lambs,Crime|Drama|Thriller,274,https://image.tmdb.org/t/p/w500/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg,3.87,62
+33,Gone Girl,Drama|Mystery|Thriller,210577,https://image.tmdb.org/t/p/w500/gdiLTof3rbPDAmPaCf4g6op46bj.jpg,3.67,61
+34,Zodiac,Crime|Drama|Mystery|Thriller,1949,https://image.tmdb.org/t/p/w500/4V4nY1as5lS68SLzFvE7w5prrEb.jpg,3.48,64
+35,No Country for Old Men,Crime|Drama|Thriller,6977,https://image.tmdb.org/t/p/w500/4mW41E1YbvYtvrwNXrDH1X3T37V.jpg,4.0,26
+36,Indiana Jones,Action|Adventure,85,https://image.tmdb.org/t/p/w500/ceG9VzoRAVGwivFU403Wc3AHRys.jpg,3.72,25
+37,The Lord of the Rings,Action|Adventure|Drama|Fantasy,120,https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg,3.61,95
+38,Jurassic Park,Adventure|Sci-Fi|Thriller,329,https://image.tmdb.org/t/p/w500/oU7Oq2kFAAlGqbU4VoAE36g4hoI.jpg,3.36,67
+39,Pirates of the Caribbean,Action|Adventure|Fantasy,22,https://image.tmdb.org/t/p/w500/8uW0DsuHPb8Fv10nBK6a6uFJnVR.jpg,3.64,47
+40,The Mummy,Action|Adventure|Fantasy|Horror,564,https://image.tmdb.org/t/p/w500/h6a6r0qy6yq8y8y8y8y8y8y8y8y8y.jpg,3.49,96
